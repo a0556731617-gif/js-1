@@ -6,11 +6,11 @@
     <title>תרגיל JavaScript 1 - חלק א׳</title>
     <script>
         // א1
-        const fullName = "אביטל שלום";
+        const firstName = "אביטל ", familyName = "שלום";
         let age = 18;
-        const city="בני ברק";
-        const isStudent="true";
-       age++;
+        const city = "בני ברק";
+        const isStudent = true;
+        age++;
     </script>
 </head>
 
@@ -18,8 +18,18 @@
     <h1>חלק א׳</h1>
     <p>פתחי את הקונסולה (F12) כדי לראות את התוצאות.</p>
     <script>
-         console.log(`my name- ${fullName} age- ${age} city- ${city} isStudent- ${isStudent}`);
-         console.log(`my age- ${age}`);
+        console.log(`my name- ${firstName}  ${familyName} age- ${age} city- ${city} isStudent- ${isStudent}`);
+        console.log(`my age- ${age}`);
+        console.log(typeof firstName);//string
+        console.log(typeof familyName);//string
+        console.log(typeof age);//number
+        console.log(typeof city);//string
+        console.log(typeof isStudent);//boolean
+        console.log("5" * "2");
+        console.log("5" - 3);
+        console.log("5" + 3);
+        console.log(7 / 2);
+
     </script>
 </body>
 
